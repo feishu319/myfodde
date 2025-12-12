@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8a28aa27c4aef4bb2fc51a258d844fd9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div style="position: fixed; 
+                       top: 10px; left: 50px; width: 500px;
+                       background-color: white; padding: 10px;
+                       border: 2px solid grey; z-index: 9999;
+                       font-size: 14px;">
+                <h4 style="margin: 0">粤港澳大湾区交互地图</h4>
+                <p style="margin: 5px 0 0 0">共 11 个城市</p>
+            </div>
+            
+    
+            <div class="folium-map" id="map_8a28aa27c4aef4bb2fc51a258d844fd9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8a28aa27c4aef4bb2fc51a258d844fd9 = L.map(
+                "map_8a28aa27c4aef4bb2fc51a258d844fd9",
+                {
+                    center: [22.704545454545457, 113.53000000000002],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 9,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_633e011494e4134680175e5d46e95bf9 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_633e011494e4134680175e5d46e95bf9.addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+            var circle_marker_f1040cb2c87cbfa51e3095711efeb144 = L.circleMarker(
+                [23.05, 113.75],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_75e24ff9fc172988dda3b94454743e1a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6cfcd6a710bbd6b06292e96ba5f825bc = $(`<div id="html_6cfcd6a710bbd6b06292e96ba5f825bc" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>东莞</h4>                     <hr>                     <b>经度:</b> 113.7500<br>                     <b>纬度:</b> 23.0500<br>                     <b>经度:</b> 113.7500<br>                 <b>聚类:</b> 1<br></div></div>`)[0];
+                popup_75e24ff9fc172988dda3b94454743e1a.setContent(html_6cfcd6a710bbd6b06292e96ba5f825bc);
+            
+        
+
+        circle_marker_f1040cb2c87cbfa51e3095711efeb144.bindPopup(popup_75e24ff9fc172988dda3b94454743e1a)
+        ;
+
+        
+    
+    
+            var circle_marker_49bf45ddff65ddb41728a43d9fad3796 = L.circleMarker(
+                [22.52, 113.38],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_77d3a700c30d34ff952ce2c2240a2656 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dab208e3eeac6fc794483adf4c881955 = $(`<div id="html_dab208e3eeac6fc794483adf4c881955" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>中山</h4>                     <hr>                     <b>经度:</b> 113.3800<br>                     <b>纬度:</b> 22.5200<br>                     <b>经度:</b> 113.3800<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_77d3a700c30d34ff952ce2c2240a2656.setContent(html_dab208e3eeac6fc794483adf4c881955);
+            
+        
+
+        circle_marker_49bf45ddff65ddb41728a43d9fad3796.bindPopup(popup_77d3a700c30d34ff952ce2c2240a2656)
+        ;
+
+        
+    
+    
+            var circle_marker_00350807ce423fb51c3c602f42d53abe = L.circleMarker(
+                [23.02, 113.12],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_dee0da75a272efb7ed4cc6c2fd68102a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a086ba3929043f1541a869d4f1f15098 = $(`<div id="html_a086ba3929043f1541a869d4f1f15098" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>佛山</h4>                     <hr>                     <b>经度:</b> 113.1200<br>                     <b>纬度:</b> 23.0200<br>                     <b>经度:</b> 113.1200<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_dee0da75a272efb7ed4cc6c2fd68102a.setContent(html_a086ba3929043f1541a869d4f1f15098);
+            
+        
+
+        circle_marker_00350807ce423fb51c3c602f42d53abe.bindPopup(popup_dee0da75a272efb7ed4cc6c2fd68102a)
+        ;
+
+        
+    
+    
+            var circle_marker_a1bfc8f9f90a8987feed6cb62c772393 = L.circleMarker(
+                [23.13, 113.26],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_47862bf31545eb3d1ca9ef943af7b6dd = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_beddda2ed7f2d8749595023886861896 = $(`<div id="html_beddda2ed7f2d8749595023886861896" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>广州</h4>                     <hr>                     <b>经度:</b> 113.2600<br>                     <b>纬度:</b> 23.1300<br>                     <b>经度:</b> 113.2600<br>                 <b>聚类:</b> 1<br></div></div>`)[0];
+                popup_47862bf31545eb3d1ca9ef943af7b6dd.setContent(html_beddda2ed7f2d8749595023886861896);
+            
+        
+
+        circle_marker_a1bfc8f9f90a8987feed6cb62c772393.bindPopup(popup_47862bf31545eb3d1ca9ef943af7b6dd)
+        ;
+
+        
+    
+    
+            var circle_marker_e860b146968c6c77358d3bc74bb1e453 = L.circleMarker(
+                [23.11, 114.42],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_20bd3202c1f9a3ce52b873e4020a8116 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2ec8f095c654b38a258b4000dc9b4d5c = $(`<div id="html_2ec8f095c654b38a258b4000dc9b4d5c" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>惠州</h4>                     <hr>                     <b>经度:</b> 114.4200<br>                     <b>纬度:</b> 23.1100<br>                     <b>经度:</b> 114.4200<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_20bd3202c1f9a3ce52b873e4020a8116.setContent(html_2ec8f095c654b38a258b4000dc9b4d5c);
+            
+        
+
+        circle_marker_e860b146968c6c77358d3bc74bb1e453.bindPopup(popup_20bd3202c1f9a3ce52b873e4020a8116)
+        ;
+
+        
+    
+    
+            var circle_marker_a1f2206732be052d4012d8f92f4444a1 = L.circleMarker(
+                [22.58, 113.08],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_bf25e564559f7cccf5b20e887e80d101 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5ece1021f083ff5b3a0a8430471db1ff = $(`<div id="html_5ece1021f083ff5b3a0a8430471db1ff" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>江门</h4>                     <hr>                     <b>经度:</b> 113.0800<br>                     <b>纬度:</b> 22.5800<br>                     <b>经度:</b> 113.0800<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_bf25e564559f7cccf5b20e887e80d101.setContent(html_5ece1021f083ff5b3a0a8430471db1ff);
+            
+        
+
+        circle_marker_a1f2206732be052d4012d8f92f4444a1.bindPopup(popup_bf25e564559f7cccf5b20e887e80d101)
+        ;
+
+        
+    
+    
+            var circle_marker_be5d5e2eb18ba1de927da9c7f8c9bd1e = L.circleMarker(
+                [22.55, 114.07],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_7358eadf73f55b67ec5b5bc22a1fe159 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9e814cfca59b832035e8349aa8627ea9 = $(`<div id="html_9e814cfca59b832035e8349aa8627ea9" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>深圳</h4>                     <hr>                     <b>经度:</b> 114.0700<br>                     <b>纬度:</b> 22.5500<br>                     <b>经度:</b> 114.0700<br>                 <b>聚类:</b> 1<br></div></div>`)[0];
+                popup_7358eadf73f55b67ec5b5bc22a1fe159.setContent(html_9e814cfca59b832035e8349aa8627ea9);
+            
+        
+
+        circle_marker_be5d5e2eb18ba1de927da9c7f8c9bd1e.bindPopup(popup_7358eadf73f55b67ec5b5bc22a1fe159)
+        ;
+
+        
+    
+    
+            var circle_marker_36dcd97b31d5a145a747e76c97ce340f = L.circleMarker(
+                [22.19, 113.54],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightgreen", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_a3b143007af22e2f6049c8f7398923c9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_54b8bbd3661e31b510589cc5deb4e21c = $(`<div id="html_54b8bbd3661e31b510589cc5deb4e21c" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>澳门</h4>                     <hr>                     <b>经度:</b> 113.5400<br>                     <b>纬度:</b> 22.1900<br>                     <b>经度:</b> 113.5400<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_a3b143007af22e2f6049c8f7398923c9.setContent(html_54b8bbd3661e31b510589cc5deb4e21c);
+            
+        
+
+        circle_marker_36dcd97b31d5a145a747e76c97ce340f.bindPopup(popup_a3b143007af22e2f6049c8f7398923c9)
+        ;
+
+        
+    
+    
+            var circle_marker_03bcbf5166922ec38343ae3b0b09bf99 = L.circleMarker(
+                [22.27, 113.57],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_031323fa8f98ebdbaabe12a668c29e46 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5dd0068ce380c56415ea3e57babc865f = $(`<div id="html_5dd0068ce380c56415ea3e57babc865f" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>珠海</h4>                     <hr>                     <b>经度:</b> 113.5700<br>                     <b>纬度:</b> 22.2700<br>                     <b>经度:</b> 113.5700<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_031323fa8f98ebdbaabe12a668c29e46.setContent(html_5dd0068ce380c56415ea3e57babc865f);
+            
+        
+
+        circle_marker_03bcbf5166922ec38343ae3b0b09bf99.bindPopup(popup_031323fa8f98ebdbaabe12a668c29e46)
+        ;
+
+        
+    
+    
+            var circle_marker_c542d1ea7b69d4d374b83e6bf6964b9c = L.circleMarker(
+                [23.05, 112.47],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_c3468eaf8ca20a6de2e0b148f3cb3738 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_78d62b47f32907cdbf93f164454e2d68 = $(`<div id="html_78d62b47f32907cdbf93f164454e2d68" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>肇庆</h4>                     <hr>                     <b>经度:</b> 112.4700<br>                     <b>纬度:</b> 23.0500<br>                     <b>经度:</b> 112.4700<br>                 <b>聚类:</b> 0<br></div></div>`)[0];
+                popup_c3468eaf8ca20a6de2e0b148f3cb3738.setContent(html_78d62b47f32907cdbf93f164454e2d68);
+            
+        
+
+        circle_marker_c542d1ea7b69d4d374b83e6bf6964b9c.bindPopup(popup_c3468eaf8ca20a6de2e0b148f3cb3738)
+        ;
+
+        
+    
+    
+            var circle_marker_2e68633ef8582f5781ca46f3bcd205b0 = L.circleMarker(
+                [22.28, 114.17],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 1}
+            ).addTo(map_8a28aa27c4aef4bb2fc51a258d844fd9);
+        
+    
+        var popup_d6d492c2e52d23bdc29381091b92d031 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_99eb95cf63afa0ce5bea71ac3084ecc8 = $(`<div id="html_99eb95cf63afa0ce5bea71ac3084ecc8" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px">                     <h4>香港</h4>                     <hr>                     <b>经度:</b> 114.1700<br>                     <b>纬度:</b> 22.2800<br>                     <b>经度:</b> 114.1700<br>                 <b>聚类:</b> 1<br></div></div>`)[0];
+                popup_d6d492c2e52d23bdc29381091b92d031.setContent(html_99eb95cf63afa0ce5bea71ac3084ecc8);
+            
+        
+
+        circle_marker_2e68633ef8582f5781ca46f3bcd205b0.bindPopup(popup_d6d492c2e52d23bdc29381091b92d031)
+        ;
+
+        
+    
+</script>
+</html>
